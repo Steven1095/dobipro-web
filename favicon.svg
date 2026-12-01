@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#07070B"/>
+  <circle cx="29" cy="35" r="19" fill="url(#dobiGrad)"/>
+  <circle cx="48" cy="17" r="7.5" fill="url(#dobiGrad)"/>
+  <path d="M7 23 C15 15, 45 29, 57 45 C42 47, 13 35, 7 23 Z" stroke="#E4E4E7" stroke-width="2.6" fill="none" opacity="0.8"/>
+  <defs>
+    <linearGradient id="dobiGrad" x1="10" y1="14" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB347"/>
+      <stop offset="0.6" stop-color="#F58220"/>
+      <stop offset="1" stop-color="#C85A00"/>
+    </linearGradient>
+  </defs>
+</svg>
