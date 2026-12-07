@@ -1,10 +1,11 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
+  "redirects": [
     {
-      "source": "/",
-      "destination": "/viewer"
+      "source": "/test",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
